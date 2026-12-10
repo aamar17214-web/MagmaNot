@@ -1,4 +1,4 @@
-```javascript
+
 import "./firebase.js";
 
 // ========================================
@@ -1654,4 +1654,3 @@ document.addEventListener(
         }
     }
 );
-``
